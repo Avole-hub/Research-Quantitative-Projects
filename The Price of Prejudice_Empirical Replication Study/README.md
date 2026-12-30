@@ -18,7 +18,7 @@ expected earnings with the more productive candidate.
 
 ## Publication status
 
-My code and analysis will follow...coming soon ! 
+My Stata code and analysis will follow...coming soon ! 
 
 ## References
 
