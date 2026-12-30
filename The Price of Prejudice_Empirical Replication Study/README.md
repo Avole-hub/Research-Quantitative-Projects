@@ -1,4 +1,4 @@
-# The Price of Prejudice
+# The Price of Prejudice: An Empirical Replication Study
 
 ## Summary
 
